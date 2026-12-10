@@ -1,2 +1,5 @@
 node_modules
 .env
+
+# client invoice - private
+"info/Invoice # 76425.pdf"
